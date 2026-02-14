@@ -1,0 +1,23 @@
+{
+	"name": "obsidian-pinterest-sync",
+	"version": "1.0.0",
+	"description": "Sync Pinterest boards to your Obsidian vault with optional AI image recognition",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "node esbuild.config.mjs production"
+	},
+	"keywords": ["obsidian", "pinterest", "sync", "image-recognition"],
+	"author": "Shuma",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^22.0.0",
+		"builtin-modules": "^4.0.0",
+		"esbuild": "^0.25.0",
+		"obsidian": "latest",
+		"typescript": "^5.7.0"
+	},
+	"optionalDependencies": {
+		"@huggingface/transformers": "^3.0.0"
+	}
+}

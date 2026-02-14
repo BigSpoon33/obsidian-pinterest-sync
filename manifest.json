@@ -1,0 +1,9 @@
+{
+	"id": "pinterest-sync",
+	"name": "Pinterest Sync",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.0",
+	"description": "Sync Pinterest boards to your vault with automatic image downloading and optional AI-powered image recognition",
+	"author": "Shuma",
+	"isDesktopOnly": true
+}
